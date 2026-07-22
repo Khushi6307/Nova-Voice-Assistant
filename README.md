@@ -1,6 +1,6 @@
 # 🎙️ Nova - Voice Assistant
 
-A Python-based Voice Assistant that listens to your voice, understands commands, and responds like a real assistant!
+"A Python-based Voice Assistant that listens for a wake word and understands voice commands to perform tasks such as answering queries, opening applications, and providing information — responding just like a real assistant!"
 
 ## 📸 Demo
 
